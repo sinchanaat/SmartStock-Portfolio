@@ -1,0 +1,18 @@
+SMARTSTOCK PORTFOLIO REPORT
+================================
+Generated: 2026-08-27 19:56:03
+
+AAPL - Apple
+Quantity: 5
+Price: $180.00
+Investment: $900.00
+Allocation: 64.29%
+
+TSLA - Tesla
+Quantity: 2
+Price: $250.00
+Investment: $500.00
+Allocation: 35.71%
+
+--------------------------------
+TOTAL INVESTMENT: $1400.00
